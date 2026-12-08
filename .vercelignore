@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+.vercel
+.deployment
+work
+screenshots
+test-results
+playwright-report
+local-phoenix
+programs
+verification
+tests
+*.log

@@ -1,0 +1,398 @@
+{
+  "network": "devnet",
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+  "observedAt": "2026-12-07T15:22:45.693Z",
+  "purpose": "Real on-chain recording fixture, deliberately left active after acceptance tests.",
+  "portfolio": {
+    "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+    "network": "devnet",
+    "source": "onchain",
+    "protocol": "GMTrade",
+    "positions": [
+      {
+        "id": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+        "market": "SOL/USD",
+        "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "collateralSymbol": "WSOL",
+        "side": "long",
+        "sizeUsd": 5,
+        "collateralUsd": 3.05613041121714,
+        "entryPrice": 60.8781112337088,
+        "markPrice": 61.182915,
+        "liquidationPrice": null,
+        "pnlUsd": 0.025033937495290433,
+        "updatedAt": "2026-12-07T15:22:45.692Z",
+        "linkedOrderIds": [
+          "VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+          "GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt"
+        ]
+      },
+      {
+        "id": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+        "market": "ETH/USD",
+        "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "collateralSymbol": "WSOL",
+        "side": "short",
+        "sizeUsd": 5,
+        "collateralUsd": 3.05613934392273,
+        "entryPrice": 1456.6515077799756,
+        "markPrice": 1457.74255,
+        "liquidationPrice": null,
+        "pnlUsd": -0.003745035151499983,
+        "updatedAt": "2026-12-07T15:22:45.692Z",
+        "linkedOrderIds": [
+          "4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+          "Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN"
+        ]
+      },
+      {
+        "id": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+        "market": "BTC/USD",
+        "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "collateralSymbol": "WSOL",
+        "side": "long",
+        "sizeUsd": 5,
+        "collateralUsd": 3.057144273301605,
+        "entryPrice": 47138.682002451205,
+        "markPrice": 47242.52,
+        "liquidationPrice": null,
+        "pnlUsd": 0.011014096400000312,
+        "updatedAt": "2026-12-07T15:22:45.692Z",
+        "linkedOrderIds": [
+          "A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+          "DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u"
+        ]
+      }
+    ],
+    "orders": [
+      {
+        "id": "VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+        "positionId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+        "market": "SOL/USD",
+        "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "long",
+        "kind": "take-profit",
+        "triggerPrice": 121.8574,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:00:42.000Z"
+      },
+      {
+        "id": "3NPbJ46dYNuey5yjCQmRz5VLyJBaFcRRXgpi7NcvsbYy",
+        "positionId": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+        "market": "SOL/USD",
+        "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "short",
+        "kind": "take-profit",
+        "triggerPrice": 15.2116325,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": true,
+        "createdAt": "2026-12-07T14:58:52.000Z"
+      },
+      {
+        "id": "4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+        "positionId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+        "market": "ETH/USD",
+        "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "short",
+        "kind": "stop-loss",
+        "triggerPrice": 2915.3278,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:22:37.000Z"
+      },
+      {
+        "id": "61j8A2ndebWiwpZYAeTB9e4NrF8xEkcgyYye7fRN7qzH",
+        "positionId": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+        "market": "SOL/USD",
+        "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "short",
+        "kind": "stop-loss",
+        "triggerPrice": 121.72632,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": true,
+        "createdAt": "2026-12-07T14:58:56.000Z"
+      },
+      {
+        "id": "A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+        "positionId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+        "market": "BTC/USD",
+        "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "long",
+        "kind": "take-profit",
+        "triggerPrice": 94277.36400490241,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:20:19.000Z"
+      },
+      {
+        "id": "DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u",
+        "positionId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+        "market": "BTC/USD",
+        "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "long",
+        "kind": "stop-loss",
+        "triggerPrice": 11776.6875,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:20:23.000Z"
+      },
+      {
+        "id": "GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt",
+        "positionId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+        "market": "SOL/USD",
+        "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "long",
+        "kind": "stop-loss",
+        "triggerPrice": 15.21952780842,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:00:47.000Z"
+      },
+      {
+        "id": "Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN",
+        "positionId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+        "market": "ETH/USD",
+        "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+        "collateralToken": "So11111111111111111111111111111111111111112",
+        "side": "short",
+        "kind": "take-profit",
+        "triggerPrice": 364.162876944993,
+        "sizeUsd": 5,
+        "status": "active",
+        "orphaned": false,
+        "createdAt": "2026-12-07T15:22:31.000Z"
+      }
+    ],
+    "updatedAt": "2026-12-07T15:22:45.693Z",
+    "slot": 530505780,
+    "warnings": [
+      "Prices and gross PnL are indicative from the official devnet keeper price service. Fees, funding, and liquidation estimates are not included.",
+      "Devnet uses only the configured GMTrade program/store deployment; it does not mirror mainnet positions."
+    ]
+  },
+  "creationTransactions": {
+    "solLongAndLinkedProtection": {
+      "open": {
+        "kind": "MarketIncrease",
+        "orderAddress": "GDug7rjew8qi5tedZRk6ywL4VGGRz2hx2AXRkh9XRMQc",
+        "size": "500000000000000000000",
+        "amount": "50000000",
+        "price": "6149893030000",
+        "transactions": [
+          {
+            "signature": "3jAH4qz3kpPnU8rL3LkRYeAiKNk7hkEpGyhKDVABZ1bkX1PAGuL67bjHegm6BMnFpzXGjS8kDBTntRa1kvTGBag7",
+            "slot": 530500119,
+            "status": "confirmed",
+            "simulationSlot": 530500113,
+            "simulationUnits": 100867
+          }
+        ]
+      },
+      "takeProfit": {
+        "kind": "LimitDecrease",
+        "orderAddress": "VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "12185740000000",
+        "transactions": [
+          {
+            "signature": "42mH7ZeEPD75xLR2ZuS6mnxidW5BVWPFuKKT2vVESFqFE2JNsz1udLAZ1uiCNm2VgdSzTJoD3MTeuLpAd4an2Ydq",
+            "slot": 530500336,
+            "status": "confirmed",
+            "simulationSlot": 530500331,
+            "simulationUnits": 79501
+          }
+        ]
+      },
+      "stopLoss": {
+        "kind": "StopLossDecrease",
+        "orderAddress": "GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "1521952780842",
+        "transactions": [
+          {
+            "signature": "4DCAoXVQ3ZP8ViSYGPsfpARyYcGBGa6aBRWWwKJsU6No5N8Q3dmD9y8bZgde1kV9uMekFrbuHiN2i5JE6m3xbTkh",
+            "slot": 530500356,
+            "status": "confirmed",
+            "simulationSlot": 530500351,
+            "simulationUnits": 79501
+          }
+        ]
+      }
+    },
+    "btcLongAndLinkedProtection": {
+      "open": {
+        "kind": "MarketIncrease",
+        "orderAddress": "B6DsRi9Gy7QiSk9qMbidWjSKpLZJUgUf3FNEwmWLx1fY",
+        "size": "500000000000000000000",
+        "amount": "50000000",
+        "price": "47634650200000000",
+        "transactions": [
+          {
+            "signature": "5rm4Rux2Puf1Kx5hRgWH4JJCAFwXKnPF1aJh68cHwEgzV8KTTZharAHuFj1KDNA1VdGbGDD15Uz3q1ixKxQ7qSoV",
+            "slot": 530504979,
+            "status": "confirmed",
+            "simulationSlot": 530504969,
+            "simulationUnits": 141783
+          }
+        ]
+      },
+      "takeProfit": {
+        "kind": "LimitDecrease",
+        "orderAddress": "A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "94277364004902422",
+        "transactions": [
+          {
+            "signature": "4jXWCEp91DunCUoyhmG18xGWFLtycUYrLavy5Fh1swLWuPQTk418Tudgqzw4LBfoocReD2VCruBudEah6eTu49dA",
+            "slot": 530505188,
+            "status": "confirmed",
+            "simulationSlot": 530505181,
+            "simulationUnits": 111344
+          }
+        ]
+      },
+      "stopLoss": {
+        "kind": "StopLossDecrease",
+        "orderAddress": "DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "11776687500000000",
+        "transactions": [
+          {
+            "signature": "5M1vz8Cg2TBrYKNAmiRsbGYy7gxmeRk82t4rtdz7eNF1mpVv2Cn7A3hU4HCKHFUSvUCKNXNSUM41HFsm3EjpZyHL",
+            "slot": 530505203,
+            "status": "confirmed",
+            "simulationSlot": 530505197,
+            "simulationUnits": 96344
+          }
+        ]
+      }
+    },
+    "ethShortAndLinkedProtection": {
+      "open": {
+        "kind": "MarketIncrease",
+        "orderAddress": "89ny1JxzwYcVheCPmta9g84hBZpTGFUN9n96aQp1brDv",
+        "size": "500000000000000000000",
+        "amount": "50000000",
+        "price": "1442211012000000",
+        "transactions": [
+          {
+            "signature": "5HVUJZW2ZKUWUqDbub4PQQWpGYix6Dm3rsh6RMLLvhG3LnkdrUFBYEAGTVgwq6xyudZ9A7LrmMrXJVEB83McydoP",
+            "slot": 530505434,
+            "status": "confirmed",
+            "simulationSlot": 530505428,
+            "simulationUnits": 125192
+          }
+        ]
+      },
+      "takeProfit": {
+        "kind": "LimitDecrease",
+        "orderAddress": "Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "364162876944993",
+        "transactions": [
+          {
+            "signature": "51woESyDqQjMnayFmQTe5vP3yANVVhPs1gSqNj3oihV6Wt6g4Uan5j2Ek486roY6MD6QQWvAgefwrV4EhJcoMACm",
+            "slot": 530505752,
+            "status": "confirmed",
+            "simulationSlot": 530505735,
+            "simulationUnits": 109840
+          }
+        ]
+      },
+      "stopLoss": {
+        "kind": "StopLossDecrease",
+        "orderAddress": "4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "2915327800000000",
+        "transactions": [
+          {
+            "signature": "3qNv7vC2vnQQpsM2EyyH5BwN31dDBEoXjtypvefojkdyEP8X9VbUfKZMpq7x9W1HeUs7iWBvtzApWhE2NC9oxa8J",
+            "slot": 530505772,
+            "status": "confirmed",
+            "simulationSlot": 530505757,
+            "simulationUnits": 97840
+          }
+        ]
+      }
+    },
+    "deliberateUnmatchedOrders": {
+      "takeProfit": {
+        "kind": "LimitDecrease",
+        "orderAddress": "3NPbJ46dYNuey5yjCQmRz5VLyJBaFcRRXgpi7NcvsbYy",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "1521163250000",
+        "transactions": [
+          {
+            "signature": "51QpaG3HCB6pRRs2QpSiu6Akg2bY62R2ABidzxwcT4NCgzRwkFWo8CFJbo86PBNi74jMBiwVoJNshrLAn2UWzhJx",
+            "slot": 530499880,
+            "status": "confirmed",
+            "simulationSlot": 530499873,
+            "simulationUnits": 85048
+          }
+        ]
+      },
+      "stopLoss": {
+        "kind": "StopLossDecrease",
+        "orderAddress": "61j8A2ndebWiwpZYAeTB9e4NrF8xEkcgyYye7fRN7qzH",
+        "size": "500000000000000000000",
+        "amount": "0",
+        "price": "12172632000000",
+        "transactions": [
+          {
+            "signature": "5TTaAG5qTr6wiY5ARDcE1EFqUYJgdnZrbeHytnZQNWhJ4oqfbWpFTip62UXoWKwxUE5E9wu1tqZKJbRyw2H6F3uu",
+            "slot": 530499897,
+            "status": "confirmed",
+            "simulationSlot": 530499891,
+            "simulationUnits": 94048
+          }
+        ]
+      }
+    }
+  },
+  "browserVerified": {
+    "actualLiveDevnetView": true,
+    "verifiedAt": "2026-12-07T15:28:46.721069+00:00",
+    "positions": 3,
+    "orders": 8,
+    "openExposureUsd": 15,
+    "stopCoveredPositions": 3,
+    "unmatchedOrders": 2,
+    "watchOnly": true,
+    "shareableQueryLinkVerified": true
+  },
+  "notes": [
+    "The SOL long position address was reopened after the earlier historical zero-state acceptance checks.",
+    "BTC long and ETH short were added with $5 notional exposure each, using wrapped test SOL collateral; each has a linked full-size take-profit and stop-loss order.",
+    "The two unmatched SOL short orders were deliberately created against an initialized zero-exposure account; they do not prove that ordinary closes routinely leave orders.",
+    "Private keys, unsigned transaction payloads, and signed transaction bytes are excluded.",
+    "The query link loads the public owner and devnet in a fresh browser without connecting or importing a signing wallet. Existing unfinished workflows retain their recovery state.",
+    "Accounts and prices can change; refresh before recording. Watch-only inspection grants no signing access."
+  ],
+  "watchOnlyUrl": "http://127.0.0.1:5173/app?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK"
+}

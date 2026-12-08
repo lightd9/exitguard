@@ -1,0 +1,42 @@
+{
+  "observedAt": "2026-12-07T16:47:28.805Z",
+  "owner": "BJsbrDPdpxvzP35TYJ7gmrcumqxVSqwDeEb4Gg3aV4Ax",
+  "network": "mainnet-beta",
+  "readOnly": true,
+  "positions": 110,
+  "phoenixPositions": 110,
+  "orders": 0,
+  "integrations": [
+    {
+      "protocolId": "gmtrade",
+      "status": "ready",
+      "source": "onchain",
+      "slot": 478659821,
+      "capabilities": {
+        "read": true,
+        "close": true,
+        "cancel": true,
+        "editProtection": false
+      }
+    },
+    {
+      "protocolId": "phoenix",
+      "status": "ready",
+      "source": "indexer",
+      "slot": 478659820,
+      "capabilities": {
+        "read": true,
+        "close": false,
+        "cancel": false,
+        "editProtection": false
+      }
+    }
+  ],
+  "warnings": [
+    "Phoenix and Solflare Perps share Phoenix accounts. Their positions are shown once, not counted twice.",
+    "Phoenix scans trader portfolio index 0 and all of its cross and isolated subaccounts, following the currently supported user-account model.",
+    "Phoenix account state is from its official indexer. A loose trigger is a review candidate; its ability to affect a future trade is not established by its presence alone.",
+    "Phoenix management opens the native venue. ExitGuard does not prepare or sign Phoenix transactions in this release.",
+    "Cross-margin collateral is shared at account level and is not allocated again to individual positions."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-07T13:03:47.440Z",
+  "network": "devnet",
+  "method": "Actual running API, public on-chain account reads, unsigned official SDK simulation",
+  "signed": false,
+  "broadcast": false,
+  "keeperExecutionVerified": false,
+  "program": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
+  "store": "CTDLvGGXnoxvqLyTpGzdGLg9pD6JexKxKXSV8tqqo8bN",
+  "rpcReachable": true,
+  "publicWallet": "5c2VXkw5CuJKTZ5YEXSSRLEvdH4M6SWwMfupFEsdbGBu",
+  "portfolioSlot": 530471091,
+  "positions": [
+    {
+      "id": "6GFPHtXwJ3jBCkR6s4ofMKpdDdZNzj2HijGAqkAmtK7",
+      "market": "BTC/USD",
+      "side": "short",
+      "sizeUsd": 19.9938823709612,
+      "markPrice": 46832.01
+    }
+  ],
+  "close": {
+    "targetId": "6GFPHtXwJ3jBCkR6s4ofMKpdDdZNzj2HijGAqkAmtK7",
+    "requiresSetup": false,
+    "simulation": {
+      "phase": "action",
+      "ok": true,
+      "unitsConsumed": 75712,
+      "logs": [
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+        "Program log: CreateIdempotent",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 5936 of 578748 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [1]",
+        "Program log: Instruction: CreateOrderV2",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [2]",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 2391 of 528509 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success",
+        "Program data: 4AHlP/48vp+yrhZrAAAAAKonnS1zO8jxwBSrN6JWJCEcqXbLGZ7GLqJ5zd5Y9p41cT+1vTHKXeJq2vst8RdqIPaVMgcjhD3J/OsCpLs0gdQBAVklIA5dYMYcBWSI3sv4dwnSkVtgVXKVCPDg634KKhY=",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 48524 of 572812 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success"
+      ],
+      "error": null
+    },
+    "warnings": [
+      "This submits a market decrease request. Keeper execution must reduce the position to zero before protection is canceled.",
+      "Execution price bound: 1.0% from an indicative official devnet keeper reference (at most 60 seconds old). A fill is not guaranteed."
+    ]
+  },
+  "funding": {
+    "available": false,
+    "reason": "One requestAirdrop attempt to official devnet RPC returned HTTP 410: RPC faucet closed. No transaction signed or broadcast."
+  },
+  "sources": [
+    "https://devnet.gmtrade.xyz/",
+    "https://api.devnet.solana.com",
+    "https://github.com/gmsol-labs/gmx-solana"
+  ],
+  "browser": {
+    "checkedAt": "2026-12-07T13:07:38.037Z",
+    "network": "devnet",
+    "source": "actual running API and public RPC; no mocked requests",
+    "positionRows": 1,
+    "displayedMarket": "BTC/USD",
+    "watchOnlyApprovalDisabled": true,
+    "pageErrors": [],
+    "signed": false,
+    "broadcast": false
+  },
+  "cancellationAvailability": {
+    "observedAt": "2026-12-07T13:04:21.314Z",
+    "signed": false,
+    "broadcast": false,
+    "activeOrders": 19,
+    "protectionOrders": 0,
+    "orphanCandidates": 0,
+    "scanSlot": 530471256,
+    "narrowProtectionScans": [
+      {
+        "kind": 7,
+        "orderType": "take-profit",
+        "slot": 530471503,
+        "count": 0,
+        "accounts": []
+      },
+      {
+        "kind": 8,
+        "orderType": "stop-loss",
+        "slot": 530471503,
+        "count": 0,
+        "accounts": []
+      }
+    ],
+    "cancellationSimulated": false
+  }
+}

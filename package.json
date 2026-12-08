@@ -1,0 +1,46 @@
+{
+  "name": "exitguard",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite --host 127.0.0.1\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx server/index.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@ellipsis-labs/rise": "0.13.0",
+    "@floating-ui/dom": "^1.8.0",
+    "@gmsol-labs/gmsol-sdk": "0.11.0",
+    "@solana/kit": "8.4.0",
+    "@solana/web3.js": "^1.98.4",
+    "@wallet-standard/app": "latest",
+    "@wallet-standard/base": "latest",
+    "bs58": "latest",
+    "clsx": "^2.1.1",
+    "dotenv": "latest",
+    "express": "^5.1.0",
+    "lucide-react": "latest",
+    "motion": "^15.0.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.7.3",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "concurrently": "latest",
+    "tailwindcss": "^4.3.5",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

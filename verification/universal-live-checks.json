@@ -1,0 +1,370 @@
+{
+  "checkedAt": "2026-12-07T16:34:12.876Z",
+  "checks": [
+    {
+      "ok": true,
+      "network": "devnet",
+      "observedAt": "2026-12-07T16:34:12.876Z",
+      "snapshot": {
+        "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+        "network": "devnet",
+        "source": "live",
+        "positions": [
+          {
+            "id": "gmtrade:3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "market": "SOL/USD",
+            "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "collateralSymbol": "WSOL",
+            "side": "long",
+            "sizeUsd": 5,
+            "collateralUsd": 3.01240255541642,
+            "entryPrice": 60.8781112337088,
+            "markPrice": 60.307495,
+            "liquidationPrice": null,
+            "pnlUsd": -0.04686546791162943,
+            "updatedAt": "2026-12-07T16:34:12.870Z",
+            "linkedOrderIds": [
+              "gmtrade:VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+              "gmtrade:GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt"
+            ],
+            "nativeId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "accountId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "protocolId": "gmtrade",
+            "venueLabel": "GMTrade",
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "protection": "protected"
+          },
+          {
+            "id": "gmtrade:8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "market": "ETH/USD",
+            "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "collateralSymbol": "WSOL",
+            "side": "short",
+            "sizeUsd": 5,
+            "collateralUsd": 3.01241136031069,
+            "entryPrice": 1456.6515077799756,
+            "markPrice": 1456.73315,
+            "liquidationPrice": null,
+            "pnlUsd": -0.0002802393695002776,
+            "updatedAt": "2026-12-07T16:34:12.870Z",
+            "linkedOrderIds": [
+              "gmtrade:4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+              "gmtrade:Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN"
+            ],
+            "nativeId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "accountId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "protocolId": "gmtrade",
+            "venueLabel": "GMTrade",
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "protection": "protected"
+          },
+          {
+            "id": "gmtrade:DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "market": "BTC/USD",
+            "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "collateralSymbol": "WSOL",
+            "side": "long",
+            "sizeUsd": 5,
+            "collateralUsd": 3.0134019109160652,
+            "entryPrice": 47138.682002451205,
+            "markPrice": 47518.295,
+            "liquidationPrice": null,
+            "pnlUsd": 0.04026555065000047,
+            "updatedAt": "2026-12-07T16:34:12.870Z",
+            "linkedOrderIds": [
+              "gmtrade:A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+              "gmtrade:DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u"
+            ],
+            "nativeId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "accountId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "protocolId": "gmtrade",
+            "venueLabel": "GMTrade",
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "protection": "protected"
+          }
+        ],
+        "orders": [
+          {
+            "id": "gmtrade:VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+            "positionId": "gmtrade:3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "market": "SOL/USD",
+            "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "long",
+            "kind": "take-profit",
+            "triggerPrice": 121.8574,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:00:42.000Z",
+            "nativeId": "VNYRR8UA2QkV6NmHuMao2ThMD4grUFvdfMBNoJ9AE33",
+            "protocolId": "gmtrade",
+            "accountId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv"
+          },
+          {
+            "id": "gmtrade:3NPbJ46dYNuey5yjCQmRz5VLyJBaFcRRXgpi7NcvsbYy",
+            "positionId": "gmtrade:Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+            "market": "SOL/USD",
+            "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "short",
+            "kind": "take-profit",
+            "triggerPrice": 15.2116325,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": true,
+            "createdAt": "2026-12-07T14:58:52.000Z",
+            "nativeId": "3NPbJ46dYNuey5yjCQmRz5VLyJBaFcRRXgpi7NcvsbYy",
+            "protocolId": "gmtrade",
+            "accountId": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+            "association": "unmatched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK"
+          },
+          {
+            "id": "gmtrade:4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+            "positionId": "gmtrade:8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "market": "ETH/USD",
+            "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "short",
+            "kind": "stop-loss",
+            "triggerPrice": 2915.3278,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:22:37.000Z",
+            "nativeId": "4UcXEnAWZ533vb4jvYVzJDnHNfUQ2UF2hkGq3WCFMPyy",
+            "protocolId": "gmtrade",
+            "accountId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3"
+          },
+          {
+            "id": "gmtrade:61j8A2ndebWiwpZYAeTB9e4NrF8xEkcgyYye7fRN7qzH",
+            "positionId": "gmtrade:Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+            "market": "SOL/USD",
+            "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "short",
+            "kind": "stop-loss",
+            "triggerPrice": 121.72632,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": true,
+            "createdAt": "2026-12-07T14:58:56.000Z",
+            "nativeId": "61j8A2ndebWiwpZYAeTB9e4NrF8xEkcgyYye7fRN7qzH",
+            "protocolId": "gmtrade",
+            "accountId": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+            "association": "unmatched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK"
+          },
+          {
+            "id": "gmtrade:A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+            "positionId": "gmtrade:DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "market": "BTC/USD",
+            "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "long",
+            "kind": "take-profit",
+            "triggerPrice": 94277.36400490241,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:20:19.000Z",
+            "nativeId": "A8NPe6vzx3e6Z2rfiByLLxnrLQF4gEwS4JbbVFB2EXG3",
+            "protocolId": "gmtrade",
+            "accountId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3"
+          },
+          {
+            "id": "gmtrade:DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u",
+            "positionId": "gmtrade:DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "market": "BTC/USD",
+            "marketToken": "7VuNcy1A22rYfiaqaqbGZr9z9PmmahAsc6RNET165GiW",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "long",
+            "kind": "stop-loss",
+            "triggerPrice": 11776.6875,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:20:23.000Z",
+            "nativeId": "DLDziCsnLGB8zjiHd25DgKp4ChnCp2Dskd5mFwdCEQ3u",
+            "protocolId": "gmtrade",
+            "accountId": "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3"
+          },
+          {
+            "id": "gmtrade:GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt",
+            "positionId": "gmtrade:3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "market": "SOL/USD",
+            "marketToken": "xiLDzynfr7JEoYinAEunZtdz9ubjVAqa5Ap7gJ9y43L",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "long",
+            "kind": "stop-loss",
+            "triggerPrice": 15.21952780842,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:00:47.000Z",
+            "nativeId": "GyTDTokETV2g4vXMnfAJdfQxpXd3G7bGHzeA9cs9kEJt",
+            "protocolId": "gmtrade",
+            "accountId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv"
+          },
+          {
+            "id": "gmtrade:Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN",
+            "positionId": "gmtrade:8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "market": "ETH/USD",
+            "marketToken": "338dwWNqFoXsaw8UzGjVnxqzvrfLWqtMTSUSeZXwaQnY",
+            "collateralToken": "So11111111111111111111111111111111111111112",
+            "side": "short",
+            "kind": "take-profit",
+            "triggerPrice": 364.162876944993,
+            "sizeUsd": 5,
+            "status": "active",
+            "orphaned": false,
+            "createdAt": "2026-12-07T15:22:31.000Z",
+            "nativeId": "Hg6znixnRnv58NmXckm3XqhREUSrNun7K284shXdefhN",
+            "protocolId": "gmtrade",
+            "accountId": "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+            "association": "matched",
+            "reduceOnly": null,
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK&position=8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3"
+          }
+        ],
+        "integrations": [
+          {
+            "protocolId": "gmtrade",
+            "name": "GMTrade",
+            "apps": [
+              "gmtrade"
+            ],
+            "status": "ready",
+            "source": "onchain",
+            "positionsAvailable": true,
+            "ordersAvailable": true,
+            "updatedAt": "2026-12-07T16:34:12.870Z",
+            "slot": 530523731,
+            "message": "On-chain positions and orders read. Close and cleanup are available in the GMTrade manager with owner approval.",
+            "warnings": [
+              "Prices and gross PnL are indicative from the official devnet keeper price service. Fees, funding, and liquidation estimates are not included.",
+              "Devnet uses only the configured GMTrade program/store deployment; it does not mirror mainnet positions."
+            ],
+            "capabilities": {
+              "read": true,
+              "close": true,
+              "cancel": true,
+              "editProtection": false
+            },
+            "manageUrl": "/app/gmtrade?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK"
+          },
+          {
+            "protocolId": "phoenix",
+            "name": "Phoenix",
+            "apps": [
+              "phoenix",
+              "solflare"
+            ],
+            "status": "unsupported",
+            "source": null,
+            "positionsAvailable": false,
+            "ordersAvailable": false,
+            "updatedAt": null,
+            "slot": null,
+            "message": "Phoenix and Solflare Perps use the mainnet Phoenix API. A public devnet deployment is not configured; no mainnet data was substituted.",
+            "warnings": [],
+            "capabilities": {
+              "read": false,
+              "close": false,
+              "cancel": false,
+              "editProtection": false
+            },
+            "manageUrl": "https://www.phoenix.trade/"
+          }
+        ],
+        "updatedAt": "2026-12-07T16:34:12.870Z"
+      }
+    },
+    {
+      "ok": true,
+      "network": "mainnet-beta",
+      "observedAt": "2026-12-07T16:34:08.947Z",
+      "snapshot": {
+        "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+        "network": "mainnet-beta",
+        "source": "live",
+        "positions": [],
+        "orders": [],
+        "integrations": [
+          {
+            "protocolId": "gmtrade",
+            "name": "GMTrade",
+            "apps": [
+              "gmtrade"
+            ],
+            "status": "ready",
+            "source": "onchain",
+            "positionsAvailable": true,
+            "ordersAvailable": true,
+            "updatedAt": "2026-12-07T16:34:08.811Z",
+            "slot": 478656076,
+            "message": "On-chain positions and orders read. Close and cleanup are available in the GMTrade manager with owner approval.",
+            "warnings": [],
+            "capabilities": {
+              "read": true,
+              "close": true,
+              "cancel": true,
+              "editProtection": false
+            },
+            "manageUrl": "/app/gmtrade?network=mainnet-beta&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK"
+          },
+          {
+            "protocolId": "phoenix",
+            "name": "Phoenix",
+            "apps": [
+              "phoenix",
+              "solflare"
+            ],
+            "status": "ready",
+            "source": "indexer",
+            "positionsAvailable": true,
+            "ordersAvailable": true,
+            "updatedAt": "2026-12-07T16:34:08.888Z",
+            "slot": 478656074,
+            "message": "No registered Phoenix account was found for this owner in trader index 0. No positions or orders were returned.",
+            "warnings": [
+              "Phoenix and Solflare Perps share Phoenix accounts. Their positions are shown once, not counted twice.",
+              "Phoenix scans trader portfolio index 0 and all of its cross and isolated subaccounts, following the currently supported user-account model.",
+              "Phoenix account state is from its official indexer. A loose trigger is a review candidate; its ability to affect a future trade is not established by its presence alone.",
+              "Phoenix management opens the native venue. ExitGuard does not prepare or sign Phoenix transactions in this release."
+            ],
+            "capabilities": {
+              "read": true,
+              "close": false,
+              "cancel": false,
+              "editProtection": false
+            },
+            "manageUrl": "https://www.phoenix.trade/"
+          }
+        ],
+        "updatedAt": "2026-12-07T16:34:08.927Z"
+      }
+    }
+  ]
+}

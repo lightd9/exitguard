@@ -1,0 +1,76 @@
+{
+  "checkedOn": "2026-12-07",
+  "network": "mainnet-beta",
+  "sdkVersion": "0.11.0",
+  "signed": false,
+  "broadcast": false,
+  "portfolio": {
+    "slot": 478572694,
+    "positionCount": 3,
+    "orderCount": 0,
+    "markets": [
+      "USDCAD/USD",
+      "AUD/USD",
+      "USDCHF/USD"
+    ]
+  },
+  "close": {
+    "targetId": "17UarFbWcaJukmfEVifG95xjckbh4t827t7ia8sPovS",
+    "requestAddress": "J4Tx8sJB3sMAhGtdbTLupJZWB6MZ6iiS7fmPGqzYGSyb",
+    "simulation": {
+      "phase": "action",
+      "ok": true,
+      "unitsConsumed": 63740,
+      "logs": [
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+        "Program log: CreateIdempotent",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 4436 of 581748 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [1]",
+        "Program log: Instruction: CreateOrderV2",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [2]",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 2373 of 540463 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success",
+        "Program data: 4AHlP/48vp+qmhZrAAAAAKonnS1zO8jxwBSrN6JWJCEcqXbLGZ7GLqJ5zd5Y9p41/XnksWrurC4hlVWR/7mrgwlrhiBFAgliHG2qqs+HEr4BAAdSbAkbkEKWZHZyrNcp3ycGawPm+aHqJA3i2PKmjUM=",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 41052 of 577312 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success"
+      ],
+      "error": null
+    },
+    "requiresSetup": false,
+    "transactionBytes": 746
+  },
+  "cancel": {
+    "targetId": "B4shD33YzLBWEi2KVFkvMBGkhs6voxTQehhAGNvPV1sG",
+    "simulation": {
+      "phase": "action",
+      "ok": true,
+      "unitsConsumed": 52416,
+      "logs": [
+        "Program log: Instruction: SettleBuilderFee",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 4586 of 599700 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [1]",
+        "Program log: Instruction: CloseOrderV2",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 558685 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 554605 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo invoke [2]",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 2373 of 551151 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo consumed 47530 of 595114 compute units",
+        "Program Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo success"
+      ],
+      "error": null
+    },
+    "requiresSetup": false,
+    "transactionBytes": 739
+  }
+}

@@ -1,0 +1,53 @@
+/* Dialogs retain native focus/keyboard scrolling without an ornamental scrollbar. */
+.modal,
+.ug-wallet-dialog {
+  min-inline-size: 0;
+  max-inline-size: calc(100vw - 24px);
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  overflow-wrap: anywhere;
+}
+.modal::-webkit-scrollbar,
+.modal .plm-body::-webkit-scrollbar,
+.modal.ug-gm-management::-webkit-scrollbar,
+.ug-wallet-dialog::-webkit-scrollbar { display: none; }
+.modal :where(input, select, button, fieldset, dl, dd) { min-inline-size: 0; }
+.modal :where(code, dd) { overflow-wrap: anywhere; }
+.modal > .modal-header { position: sticky; top: 0; z-index: 2; background: var(--surface); padding-bottom: 12px; }
+.modal:not(.plm-dialog):not(.ug-gm-management) > .modal-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--surface);
+  gap: 10px;
+}
+.modal .modal-footer > button { border-radius: 8px; }
+.modal.help-modal { width: min(680px, calc(100vw - 24px)); }
+.modal.workflow-modal { width: min(680px, calc(100vw - 24px)); }
+.modal .how-steps { margin-block: 0; }
+.modal.workflow-modal .review-actions { gap: 12px; margin-bottom: 16px; }
+.modal.workflow-modal .review-actions p { line-height: 1.6; margin-top: 3px; }
+.modal.workflow-modal .review-position { margin-bottom: 16px; padding-block: 12px; }
+.modal.workflow-modal .workflow-demo-notice { margin-bottom: 14px; }
+.modal.workflow-modal .review-linked-orders { margin-bottom: 14px; padding-block: 10px; }
+.modal.workflow-modal .slippage-control { margin-bottom: 14px; padding-block: 11px; }
+
+@media (max-height: 760px) {
+  .modal:not(.plm-dialog):not(.ug-gm-management) { max-height: calc(100dvh - 24px); }
+  .modal:not(.plm-dialog):not(.ug-gm-management) > .modal-header { padding: 14px 20px 8px; }
+  .modal .modal-subtitle { margin-block: 6px 12px; line-height: 1.55; }
+  .modal .how-steps li { padding-block: 10px; }
+  .modal .how-steps p { line-height: 1.6; }
+  .modal .review-actions { margin-block: 12px; gap: 10px; }
+  .modal .review-notice { margin-top: 12px; padding: 10px 12px; }
+  .modal .modal-footer { padding-block: 12px; margin-top: 12px; }
+  .modal .wallet-divider { margin-block: 14px; }
+  .modal .wallet-security { margin-block: 14px; }
+}
+@media (max-width: 600px) {
+  .modal:not(.plm-dialog):not(.ug-gm-management) { max-height: calc(100dvh - 16px); }
+  .modal .modal-header > h2 { font-size: 18px; }
+  .modal .modal-footer { flex-wrap: wrap; padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .modal .modal-footer > button { flex: 1 1 120px; min-height: 44px; }
+  .modal .modal-header > button { flex-shrink: 0; min-height: 44px; min-width: 44px; }
+}

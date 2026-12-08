@@ -1,0 +1,69 @@
+/* Component utilities only: preserve the existing app and landing-page reset. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700;750&display=swap');
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@import './styles.css';
+@source './components';
+@source './lib';
+@source './LandingPage.tsx';
+
+@theme inline {
+  --color-background: var(--surface);
+  --color-foreground: var(--text);
+  --color-card: var(--surface-raised);
+  --color-card-foreground: var(--text);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--accent-ink);
+  --color-secondary: var(--surface-raised);
+  --color-secondary-foreground: var(--text);
+  --color-muted: var(--surface-hover);
+  --color-muted-foreground: var(--secondary);
+  --color-border: var(--border);
+  --color-ring: var(--accent);
+  --color-destructive: var(--red);
+  --color-success: var(--green);
+  --color-warning: var(--amber);
+}
+
+.workspace-tooltip { background: var(--surface-raised); color: var(--text); border-color: var(--border-strong); border-radius: 7px; padding: 8px 11px; font: 11px/1.6 var(--font-ui); box-shadow: 0 8px 24px #0004; }
+.metric-help { display: inline-grid; place-items: center; width: 22px; height: 22px; margin: -4px -3px -4px auto; color: var(--muted); }
+.metric-help:hover { color: var(--text); background: var(--surface-hover); }
+.workspace-select { min-width: 90px; }
+.workspace-select-trigger { font: 11px var(--font-ui); min-height: 38px; height: 38px; padding: 0 12px; gap: 10px; color: var(--text); background: var(--surface-raised); border: 1px solid var(--border); }
+.workspace-select-trigger:hover { border-color: var(--border-strong); }
+.workspace-select-content { background: var(--surface-raised); color: var(--text); border-color: var(--border-strong); z-index: 35; }
+.workspace-select-option { font: 11px var(--font-ui); min-height: 38px; }
+.network-control .workspace-select { min-width: 194px; }
+.network-control .workspace-select-trigger { min-height: 44px; font-size: 12px; }
+.slippage-control .workspace-select { width: 100px; flex-shrink: 0; }
+.slippage-control > div:first-child { display: grid; gap: 5px; }
+.slippage-label { font-size: 11px; }
+.slippage-description { font-size: 9px; color: var(--secondary); }
+.position-filters { min-width: 0; }
+.workspace-table-tabs-wrapper { align-self: stretch; min-width: 0; }
+.workspace-table-tabs { display: inline-flex; border: 0; gap: 17px; }
+.workspace-table-tabs > button { position: relative; min-height: 44px; height: 44px; margin: 0; padding: 0 0 13px; color: var(--muted); font: 10px var(--font-ui); border-radius: 0; }
+.workspace-table-tabs > button[aria-selected=true] { color: var(--text); }
+.workspace-tab-count { margin-left: 5px; border-radius: 3px; padding: 1px 4px; background: var(--surface-hover); color: var(--secondary); font-size: 8px; }
+.workspace-tab-indicator { height: 2px; background: var(--accent); }
+.position-tabpanel { margin: 0; border-radius: 0; }
+.wallet-option-content { display: inline-flex; align-items: center; gap: 12px; text-align: left; }
+.wallet-option-content > span:last-child { display: grid; gap: 5px; }
+.wallet-option-content img { border-radius: 8px; }
+.wallet-options > .wallet-option { justify-content: flex-start; min-height: 67px; padding: 14px; }
+.wallet-options > .wallet-option > span { overflow: visible; }
+.wallet-option-content strong { font-size: 13px; }
+.wallet-option-content small { font-size: 10px; color: var(--secondary); }
+.wallet-copy-button { font: 11px var(--font-ui); border-radius: var(--radius-button); padding: 0 8px; }
+.watch-form .inspect-button { min-width: 40px; padding: 0 9px; }
+.watch-form .inspect-button > span > span { display: inline-grid; place-items: center; }
+.refresh-button > span { display: inline-flex; align-items: center; justify-content: center; }
+.workflow-step-icon > [role=status] { color: inherit; }
+.workflow-loader { margin-right: 3px; color: var(--accent); }
+@media (max-width: 700px) {
+  .workspace-table-tabs { gap: 15px; }
+  .workspace-table-tabs > button { font-size: 10px; }
+  .network-control .workspace-select { min-width: 0; }
+  .workspace-select-trigger, .workspace-select-option { min-height: 44px; }
+}

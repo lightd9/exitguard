@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-07T20:45:26.966Z",
+  "route": "Isolated component visual check; integrated workspace route verified by Playwright",
+  "desktop": {
+    "noHorizontalOverflow": true,
+    "accountCount": 2,
+    "gross": "Gross long\n$1,500.00\n\nAll valued long positions\n\nGross short\n$900.00\n\nAll valued short positions\n\nGross total\n$2,400.00\n\n2 valued · 0 excluded\n\nSigned net\n+$600.00\n\nNet long · directional observation"
+  },
+  "mobileAccounts": {
+    "noHorizontalOverflow": true,
+    "cardCount": 2
+  },
+  "mobile": {
+    "noHorizontalOverflow": true,
+    "chartCount": 1,
+    "gross": "Gross long\n$1,500.00\n\nAll valued long positions\n\nGross short\n$900.00\n\nAll valued short positions\n\nGross total\n$2,400.00\n\n2 valued · 0 excluded\n\nSigned net\n+$600.00\n\nNet long · directional observation"
+  },
+  "errors": [],
+  "playwright": {
+    "command": "npx playwright test tests/universal.spec.ts --grep \"exposure view nets direction\"",
+    "passed": 1,
+    "failed": 0
+  }
+}

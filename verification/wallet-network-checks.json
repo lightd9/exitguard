@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-07T18:22:11.9898432+00:00",
+  "scope": "wallet retention, source-aware venue states, portfolio totals and dialog dismissal",
+  "unit": {
+    "passed": 117,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "build": {
+    "passed": true,
+    "command": "npm run build",
+    "note": "Final build and TypeScript passed; existing nonfatal CSS custom at-rule and bundle-size warnings."
+  },
+  "browser": {
+    "fullSuite": {
+      "passed": 40,
+      "failed": 1,
+      "failure": "Unavailable-state assertion matched both Health and Positions headings; corrected to scope the Positions panel."
+    },
+    "initialFocusedRegression": {
+      "passed": 7,
+      "failed": 0
+    },
+    "finalFocusedRegression": {
+      "passed": 7,
+      "failed": 0,
+      "note": "Six scenarios passed in the final focused run. The unsupported-venue scenario initially timed out at the lazy workspace loading screen during concurrent build contention, then passed unchanged in a one-test rerun after the build completed."
+    }
+  },
+  "verifiedBehavior": [
+    "Network changes retain the owner and wallet authorization, clear old-cluster data, then rescan on the selected network.",
+    "Wallet Standard passes the selected signing chain and checks signing capability before every signature. Unsupported wallet chains keep identity but cannot sign.",
+    "Portfolio summary cards use all available apps while venue filters narrow positions, orders, and health findings.",
+    "Phoenix and Solflare Devnet panels show Mainnet-only integration availability and switch networks with the same address.",
+    "Owned loading and unavailable venue states do not ask to connect another wallet.",
+    "Wallet, workflow, and help dialogs dismiss on outside clicks when idle; content clicks and inside-to-outside drags do not dismiss.",
+    "Existing pending-workflow and exact network signing guards remain in force."
+  ],
+  "liveBrowser": {
+    "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+    "networkRoundTrip": [
+      "devnet",
+      "mainnet-beta",
+      "devnet"
+    ],
+    "ownerRetained": true,
+    "devnetExposureUsd": 15,
+    "devnetPositions": 3,
+    "devnetLooseOrders": 2,
+    "summaryVisibleUnderSolflareFilter": true,
+    "outsideClickDismissedWallet": true
+  },
+  "limits": [
+    "Phoenix/Solflare reading remains Mainnet-only in this integration. Native venue management still uses external handoffs.",
+    "This change signed or broadcast no blockchain transactions; automated signing cases use local fixtures.",
+    "Actual browser check inspected the public address without a wallet extension; connection persistence is covered by injected and Wallet Standard fixtures."
+  ]
+}

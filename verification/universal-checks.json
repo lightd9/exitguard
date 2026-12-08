@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-07T16:50:34.966239+00:00",
+  "version": "0.2.0",
+  "unit": {
+    "command": "npm test",
+    "passed": 103,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "passed": true,
+    "warnings": "CSS minifier reported existing custom at-rules; TypeScript and production compilation succeeded."
+  },
+  "browser": {
+    "fullSuiteBeforeFinalOrderAccuracyRefinement": {
+      "passed": 27,
+      "failed": 0
+    },
+    "afterRefinement": {
+      "existingUniversalChecksPassed": 5,
+      "addedUnknownStateCheckPassed": 1,
+      "note": "The added case initially expected shorter wording, was corrected to match the explicit unknown-coverage label, and passed on focused rerun. A fresh full 28-case run was not performed."
+    },
+    "responsiveWidths": [
+      375,
+      768,
+      1440
+    ],
+    "landscapeViewport": [
+      812,
+      375
+    ]
+  },
+  "capabilities": {
+    "gmtrade": "on-chain positions/orders; existing guided close and reviewed cleanup",
+    "phoenix": "mainnet indexer positions/orders; health review; native-venue management handoff",
+    "solflare": "shared Phoenix isolated-account view and native-venue handoff"
+  },
+  "limits": [
+    "Phoenix trader portfolio index 0 only, with all returned cross and isolated subaccounts.",
+    "Phoenix devnet is unsupported; no mainnet balances are substituted.",
+    "Unrecognized order states and unquantified percentage stops are review data, not verified frozen orders or missing stops.",
+    "No mainnet transaction was signed or submitted for this integration work."
+  ],
+  "liveBrowser": {
+    "verifiedAt": "2026-12-07T16:52:23.456320+00:00",
+    "url": "http://127.0.0.1:5173/app?network=devnet&owner=9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+    "positions": 3,
+    "openExposureUsd": 15,
+    "knownStopCoveredPositions": 3,
+    "knownCoveragePositions": 3,
+    "looseOrders": 2,
+    "partialVenueCoverageShown": true,
+    "watchOnly": true
+  }
+}

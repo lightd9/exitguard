@@ -1,0 +1,18 @@
+[Unit]
+Description=ExitGuard isolated Phoenix test environment
+After=network.target
+
+[Service]
+User=demo
+WorkingDirectory=/home/demo/app/local-phoenix
+Environment=PHOENIX_LOCAL_HOST=0.0.0.0
+Environment=RISE_SDK_LOCALNET_ETERNAL_SO=/home/demo/app/programs/phoenix_eternal.so
+Environment=RISE_SDK_LOCALNET_EMBER_SO=/home/demo/app/programs/phoenix_ember_program.so
+ExecStart=/usr/local/bin/node /home/demo/app/local-phoenix/node_modules/tsx/dist/cli.mjs service.ts
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

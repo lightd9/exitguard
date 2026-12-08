@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-07T16:33:33.636Z",
+  "owner": "BJsbrDPdpxvzP35TYJ7gmrcumqxVSqwDeEb4Gg3aV4Ax",
+  "source": "indexed",
+  "network": "mainnet-beta",
+  "slot": 478655906,
+  "registered": true,
+  "accounts": 61,
+  "positions": 109,
+  "orders": 0,
+  "capabilities": {
+    "read": true,
+    "close": false,
+    "cancel": false
+  },
+  "sources": [
+    "https://docs.phoenix.trade/sdk/accounts",
+    "https://github.com/Ellipsis-Labs/rise-public/tree/master/ts/src/api",
+    "https://perp-api.phoenix.trade/v1/trader/state/BJsbrDPdpxvzP35TYJ7gmrcumqxVSqwDeEb4Gg3aV4Ax?traderPdaIndex=0"
+  ],
+  "readOnly": true,
+  "coverageScope": "Phoenix traderPdaIndex 0, including all cross and isolated subaccounts returned by the official API.",
+  "limitations": [
+    "A public read-only account snapshot; no private key, signing, or order submission was used.",
+    "Phoenix/Solflare management opens the native venue; in-app close, cancel, and protection editing are not enabled.",
+    "The snapshot proves the live reader handles nonempty accounts. It does not prove any order can affect a future trade."
+  ]
+}

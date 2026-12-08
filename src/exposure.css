@@ -1,0 +1,74 @@
+/* Scoped additions only: retain the shared workspace/design tokens. */
+.eg-exposure { min-width: 0; }
+.eg-exposure-environment,.eg-exposure-scope { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border); background: var(--surface); border-radius: 6px; color: var(--secondary); padding: 6px 9px; font-size: 10px; line-height: 1.5; }
+.eg-exposure-environment { max-width: 260px; }
+.eg-exposure-totals { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 13px; margin-bottom: 16px; }
+.eg-exposure-totals article { border: 1px solid var(--border); border-radius: var(--radius-card); padding: 17px 16px; background: var(--surface); min-width: 0; }
+.eg-exposure-totals article > span { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--secondary); }
+.eg-exposure-totals strong { display: block; font-size: clamp(18px,2vw,29px); font-weight: 500; letter-spacing: -.7px; font-variant-numeric: tabular-nums; margin: 12px 0 9px; overflow-wrap: anywhere; }
+.eg-exposure-totals article > p { color: var(--muted); font-size: 10px; line-height: 1.6; }
+.eg-exposure-notice { display: flex; align-items: flex-start; gap: 9px; padding: 14px 15px; background: var(--surface-inset); border: 1px solid var(--border); border-radius: 8px; color: var(--secondary); margin-bottom: 18px; }
+.eg-exposure-notice > svg { margin-top: 2px; color: var(--accent); }
+.eg-exposure-notice strong { color: var(--text); font-size: 12px; }
+.eg-exposure-notice > div { min-width: 0; flex: 1; }
+.eg-exposure-notice-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; }
+.eg-exposure-notice p { margin-top: 5px; line-height: 1.8; font-size: 11px; }
+.eg-exposure-tabs > div:first-child { margin-bottom: 16px; }
+.eg-exposure-tabs [role=tab] { min-height: 44px; gap: 7px; font-size: 12px; }
+.eg-exposure-underlyings,.eg-exposure-accounts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.eg-exposure-underlying,.eg-exposure-account { min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 18px; }
+.eg-exposure-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+.eg-exposure-card-heading h3 { font-size: 14px; letter-spacing: -.15px; }
+.eg-exposure-card-heading p { font-size: 10px; color: var(--muted); line-height: 1.7; margin-top: 5px; }
+.eg-exposure-net { font-family: var(--mono); font-size: 11px; color: var(--secondary); text-align: right; line-height: 1.6; }
+.eg-exposure-net.is-long { color: var(--green); }
+.eg-exposure-net.is-short { color: var(--red); }
+.eg-exposure-underlying-body { display: grid; grid-template-columns: minmax(0,1fr) 115px; gap: 18px; align-items: center; }
+.eg-exposure-graph { margin: 0; min-width: 0; }
+.eg-exposure-graph svg { width: 100%; height: auto; overflow: visible; display: block; }
+.eg-exposure-graph svg text { font-family: var(--font-ui); font-size: 13px; fill: var(--secondary); }
+.eg-exposure-axis { stroke: var(--border-strong); stroke-width: 1; }
+.eg-exposure-bar-long { fill: var(--green); }
+.eg-exposure-bar-short { fill: var(--red); }
+.eg-exposure-graph figcaption { color: var(--muted); font-size: 9px; line-height: 1.5; margin-top: 8px; }
+.eg-exposure-measures { margin: 0; display: grid; gap: 12px; }
+.eg-exposure-measures dt { color: var(--muted); font-size: 10px; margin-bottom: 4px; }
+.eg-exposure-measures dd { margin: 0; font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+.eg-exposure-valuation { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 16px; color: var(--muted); font-size: 10px; line-height: 1.8; overflow-wrap: anywhere; }
+.eg-exposure-valuation strong { color: var(--secondary); }
+.eg-exposure-valuation > span { display: block; }
+.eg-exposure-warning { display: flex; align-items: flex-start; gap: 6px; color: var(--amber); font-size: 11px; line-height: 1.7; margin-top: 10px; }
+.eg-exposure-warning svg { margin-top: 2px; }
+.eg-exposure-details { margin-top: 8px; border-top: 1px solid var(--border); }
+.eg-exposure-details summary,.eg-exposure-limits summary { cursor: pointer; min-height: 44px; padding: 13px 0; font-size: 11px; color: var(--secondary); line-height: 1.7; }
+.eg-exposure-details summary:focus-visible,.eg-exposure-limits summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.eg-exposure-details ul,.eg-exposure-collateral ul { list-style: none; margin: 0; padding: 0; }
+.eg-exposure-details li { display: flex; align-items: flex-start; gap: 12px; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--border); }
+.eg-exposure-details li > div { min-width: 0; display: grid; gap: 5px; }
+.eg-exposure-details li strong { font-size: 11px; }
+.eg-exposure-details li > strong { white-space: nowrap; font-family: var(--mono); }
+.eg-exposure-details li span,.eg-exposure-details li code { color: var(--muted); font-size: 10px; line-height: 1.6; overflow-wrap: anywhere; }
+.eg-exposure-identities { margin: 0 0 14px; display: grid; gap: 7px; }
+.eg-exposure-identities > div { display: grid; grid-template-columns: 52px minmax(0,1fr); gap: 8px; font-size: 10px; line-height: 1.8; }
+.eg-exposure-identities dt { color: var(--muted); }
+.eg-exposure-identities dd { margin: 0; color: var(--secondary); overflow-wrap: anywhere; }
+.eg-exposure-account-values { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; padding-top: 16px; margin: 0; border-top: 1px solid var(--border); }
+.eg-exposure-account-values dt { color: var(--muted); font-size: 10px; line-height: 1.6; margin-bottom: 5px; }
+.eg-exposure-account-values dd { margin: 0; font-size: 12px; font-family: var(--mono); overflow-wrap: anywhere; line-height: 1.6; }
+.eg-exposure-account-values small { display: block; color: var(--muted); font-family: var(--font-ui); font-size: 10px; line-height: 1.7; margin-top: 3px; }
+.eg-exposure-small { color: var(--muted); font-size: 10px; line-height: 1.8; border-top: 1px solid var(--border); padding-top: 12px; margin-top: 16px; }
+.eg-exposure-collateral { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 14px; }
+.eg-exposure-collateral h4 { color: var(--secondary); font-size: 11px; font-weight: 500; margin-bottom: 8px; }
+.eg-exposure-collateral li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; font-size: 11px; }
+.eg-exposure-limits { border: 1px solid var(--border); border-radius: 8px; padding: 0 16px; background: var(--surface-inset); margin-top: 16px; }
+.eg-exposure-limits summary svg { margin-right: 6px; color: var(--amber); }
+.eg-exposure-limits p,.eg-exposure-limits li { font-size: 11px; color: var(--muted); line-height: 1.8; overflow-wrap: anywhere; }
+.eg-exposure-limits p { margin-bottom: 12px; }
+.eg-exposure-limits ul { margin: 0 0 15px; padding-left: 17px; display: grid; gap: 8px; }
+.eg-exposure-empty { padding: 36px 22px; text-align: center; }
+.eg-exposure-empty > svg { color: var(--muted); margin-bottom: 12px; }
+.eg-exposure-empty h3 { font-size: 15px; margin-bottom: 9px; }
+.eg-exposure-empty p { color: var(--muted); font-size: 12px; line-height: 1.8; max-width: 600px; margin: auto; }
+@media (max-width: 1100px) { .eg-exposure-underlyings,.eg-exposure-accounts { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 700px) { .eg-exposure-intro { flex-direction: column; gap: 10px; } .eg-exposure-intro h2 { font-size: 20px; } .eg-exposure-intro p { font-size: 11px; } .eg-exposure-totals { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; } .eg-exposure-totals article { padding: 14px 12px; } .eg-exposure-totals strong { font-size: 23px; } .eg-exposure-underlying,.eg-exposure-account { padding: 15px; } .eg-exposure-underlying-body { grid-template-columns: minmax(0,1fr); gap: 18px; } .eg-exposure-measures { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; } .eg-exposure-card-heading { gap: 9px; } .eg-exposure-scope { max-width: 115px; font-size: 9px; padding: 5px 6px; } }
+@media (max-width: 370px) { .eg-exposure-totals strong { font-size: 20px; } .eg-exposure-underlying-body { grid-template-columns: minmax(0,1fr); } .eg-exposure-measures { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; } .eg-exposure-measures dd { font-size: 11px; } }

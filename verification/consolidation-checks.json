@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-07T17:26:02.915487+00:00",
+  "version": "0.2.0",
+  "scope": "single universal workspace consolidation",
+  "unit": {
+    "command": "npm test",
+    "passed": 112,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "passed": true,
+    "warnings": "Existing CSS custom at-rule warnings and a JavaScript chunk over 500 kB; TypeScript and production build succeeded."
+  },
+  "browser": {
+    "fullSuiteBeforeFinalNavigationRefinement": {
+      "passed": 30,
+      "failed": 0
+    },
+    "afterNavigationRefinement": {
+      "passed": 3,
+      "failed": 0,
+      "cases": [
+        "legacy GMTrade route and selected position",
+        "Back/Forward keeps guarded environment and canonical URL",
+        "watch-only combined wallet read"
+      ]
+    },
+    "note": "A fresh full 31-case suite was not run after the final navigation guard. The full 30-case suite passed before it and all three affected navigation cases passed afterward."
+  },
+  "verifiedBehavior": [
+    "Only /app mounts the trading workspace; old /app/gmtrade URLs canonicalize there.",
+    "GMTrade exit and scoped cleanup reviews, recovery and receipts open inline.",
+    "One guarded wallet/network/action controller powers the combined workspace.",
+    "Demo execution changes GMTrade sample state and preserves Phoenix samples; Reset demo restores it.",
+    "A one-order cleanup reviews and cancels only that order.",
+    "The user browser completed a simulated SOL exit, displayed a receipt in the shared workspace, and was reset to five demo positions with zero old-manager links."
+  ],
+  "liveRead": {
+    "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+    "network": "devnet",
+    "positions": 3,
+    "orders": 8,
+    "exposureUsd": 15.0,
+    "integrations": [
+      {
+        "protocolId": "gmtrade",
+        "status": "ready",
+        "source": "onchain",
+        "slot": 530535523
+      },
+      {
+        "protocolId": "phoenix",
+        "status": "unsupported",
+        "source": null,
+        "slot": null
+      }
+    ],
+    "oldManagerLinks": 0,
+    "updatedAt": "2026-12-07T17:20:55.04Z"
+  },
+  "limits": [
+    "Phoenix and Solflare trading actions remain external native-venue handoffs.",
+    "No blockchain transaction was signed or broadcast for this consolidation. Browser signing-contract tests use local fixtures and mocked APIs.",
+    "Existing recording positions and orders were left intact."
+  ]
+}

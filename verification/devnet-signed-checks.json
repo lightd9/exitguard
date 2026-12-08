@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "network": "devnet",
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "rpc": "https://api.devnet.solana.com",
+  "protocol": "GMTrade",
+  "programId": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
+  "store": "CTDLvGGXnoxvqLyTpGzdGLg9pD6JexKxKXSV8tqqo8bN",
+  "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+  "testMethod": {
+    "actualRunningAppAndApi": true,
+    "apiStubs": false,
+    "wallet": "Wallet Standard test adapter; signer retained in Node test process",
+    "browserExtensionCoverage": false,
+    "twoSeparateScenarios": true,
+    "mainnetSignedOrBroadcast": false
+  },
+  "closeScenario": {
+    "positionId": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+    "reviewedOrderIds": [
+      "51urnsLC15Cy6LZXdjyD4F37dSzMrZSKwqVT8y6zomEQ",
+      "75mdeKwaF1Rvpxf8VciXoNBk8Zqxjq9zYhYQ8ECZsRdv"
+    ],
+    "sizeUsd": 5,
+    "exitGuardClose": {
+      "signature": "2KFPVFtBqyoGH4rFvQyKHw99GMS2mcU7h2rw2iSmiGv4Zws3ZiMCtT7XvMej8UKaqPRAxnVbZFp8omDqaZEG2tUB",
+      "slot": 530475683,
+      "confirmationStatus": "finalized",
+      "err": null
+    },
+    "keeperExecution": {
+      "signature": "52GQ3oCwwbg2wHiH7txnzJFSEo7B15fcwVhoNzpmtf1tD2woYFbhoTVXBk88nHZaLieKySQvDs8H1y7cnD1KgXK1",
+      "slot": 530475734,
+      "confirmationStatus": "finalized",
+      "err": null
+    },
+    "keeperOrderRemovals": [
+      {
+        "signature": "55FY7r7FFzd4vZ5x8itktCAyKpPdi69W6BUuzpnKsJD1wtax2Hgn5Cii4Kgnm9GNkpe6R7V6RjaosHqn2GvWAcoX",
+        "slot": 530475747,
+        "confirmationStatus": "finalized",
+        "err": null
+      },
+      {
+        "signature": "122mXuqiEtMJyFpwcSUG4w57fkwbkvzg3TBs4eoUvCJdy1ndxznJTeJqfmNPXvcwv1qqjMmAe74W2w61dpWecQhS",
+        "slot": 530475747,
+        "confirmationStatus": "finalized",
+        "err": null
+      }
+    ],
+    "exitGuardCancellationTransactions": 0,
+    "receiptRecovery": {
+      "readOnly": true,
+      "newSignatures": 0,
+      "newSubmissions": 0,
+      "verifiedAt": "2026-12-07T14:45:49.023Z"
+    },
+    "finalState": {
+      "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+      "confirmations": [
+        {
+          "signature": "2KFPVFtBqyoGH4rFvQyKHw99GMS2mcU7h2rw2iSmiGv4Zws3ZiMCtT7XvMej8UKaqPRAxnVbZFp8omDqaZEG2tUB",
+          "confirmationStatus": "finalized",
+          "confirmations": null,
+          "err": null,
+          "slot": 530475683,
+          "status": {
+            "Ok": null
+          }
+        }
+      ],
+      "accounts": {
+        "slot": 530496513,
+        "position": {
+          "id": "3AxpeULHHReAeFctFHMKU2NkeLwB6zaMtehgBNjDHENv",
+          "exists": false,
+          "zeroExposure": true
+        },
+        "orders": [
+          {
+            "id": "51urnsLC15Cy6LZXdjyD4F37dSzMrZSKwqVT8y6zomEQ",
+            "exists": false
+          },
+          {
+            "id": "75mdeKwaF1Rvpxf8VciXoNBk8Zqxjq9zYhYQ8ECZsRdv",
+            "exists": false
+          }
+        ]
+      },
+      "apiSlot": 530496515,
+      "apiTargetExposureAndOrdersZero": true
+    },
+    "receipt": "devnet-close-receipt.json"
+  },
+  "cleanupScenario": {
+    "positionId": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+    "reviewedOrderIds": [
+      "3NsqoMshZhesNaob2Ccbs1BmvwGBp7ekoRcfZVBnigYY",
+      "Bsz2QoHoZWqWqiwwrvrkYrezXxNoJUyspygK3ukbVdYS"
+    ],
+    "fixture": "Deliberately retained initialized zero-exposure position with two TP/SL orders; no new open exposure or close action.",
+    "fixtureDoesNotProveLeftoverOrderPrevalence": true,
+    "signedRunStartedAt": "2026-12-07T14:38:02.764Z",
+    "signedRunFinishedAt": "2026-12-07T14:38:40.574Z",
+    "actualCancellationTransactions": [
+      {
+        "kind": "cancel",
+        "targetId": "3NsqoMshZhesNaob2Ccbs1BmvwGBp7ekoRcfZVBnigYY",
+        "signature": "31Fh2rQoVAVsoHeuuVJsHv6izucBMPFAkFp9UsZBJzHTQYPDrUFUxS3Yee2drhqeUDYFAyQUVD5fgNSTsUZqu9vB",
+        "signedAt": "2026-12-07T14:38:20.293Z",
+        "network": "devnet",
+        "simulation": {
+          "ok": true,
+          "unitsConsumed": 58890
+        },
+        "confirmation": {
+          "signature": "31Fh2rQoVAVsoHeuuVJsHv6izucBMPFAkFp9UsZBJzHTQYPDrUFUxS3Yee2drhqeUDYFAyQUVD5fgNSTsUZqu9vB",
+          "slot": 530494750,
+          "confirmationStatus": "finalized",
+          "err": null
+        }
+      },
+      {
+        "kind": "cancel",
+        "targetId": "Bsz2QoHoZWqWqiwwrvrkYrezXxNoJUyspygK3ukbVdYS",
+        "signature": "3YNJxgZZyCyQYY7Cp1JSaaGd3W867qAnWGNiLHcEFgmQPU5dC8XjYpe5JTT9WEVgAroHyE7nfRnVeiBpWMfVSKjK",
+        "signedAt": "2026-12-07T14:38:31.745Z",
+        "network": "devnet",
+        "simulation": {
+          "ok": true,
+          "unitsConsumed": 54389
+        },
+        "confirmation": {
+          "signature": "3YNJxgZZyCyQYY7Cp1JSaaGd3W867qAnWGNiLHcEFgmQPU5dC8XjYpe5JTT9WEVgAroHyE7nfRnVeiBpWMfVSKjK",
+          "slot": 530494798,
+          "confirmationStatus": "finalized",
+          "err": null
+        }
+      }
+    ],
+    "duplicateRelayRecovery": {
+      "additionalSignatures": 0,
+      "observedErrors": [
+        {
+          "path": "/api/submit",
+          "status": 422,
+          "error": "Transaction simulation failed before relay: \"AlreadyProcessed\". Check its signature before retrying."
+        },
+        {
+          "path": "/api/submit",
+          "status": 502,
+          "error": "Simulation failed. \nMessage: Transaction simulation failed: This transaction has already been processed. \nLogs: \n[]. \nCatch the `SendTransactionError` and call `getLogs()` on it for full details."
+        }
+      ],
+      "outcome": "Original signatures finalized; final accounts independently verified."
+    },
+    "receiptRecheck": {
+      "readOnly": true,
+      "newSignatures": 0,
+      "newSubmissions": 0,
+      "verifiedAt": "2026-12-07T14:46:45.262Z"
+    },
+    "finalState": {
+      "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+      "confirmations": [
+        {
+          "signature": "31Fh2rQoVAVsoHeuuVJsHv6izucBMPFAkFp9UsZBJzHTQYPDrUFUxS3Yee2drhqeUDYFAyQUVD5fgNSTsUZqu9vB",
+          "confirmationStatus": "finalized",
+          "confirmations": null,
+          "err": null,
+          "slot": 530494750,
+          "status": {
+            "Ok": null
+          }
+        },
+        {
+          "signature": "3YNJxgZZyCyQYY7Cp1JSaaGd3W867qAnWGNiLHcEFgmQPU5dC8XjYpe5JTT9WEVgAroHyE7nfRnVeiBpWMfVSKjK",
+          "confirmationStatus": "finalized",
+          "confirmations": null,
+          "err": null,
+          "slot": 530494798,
+          "status": {
+            "Ok": null
+          }
+        }
+      ],
+      "accounts": {
+        "slot": 530496756,
+        "position": {
+          "id": "Dttpg824qRxBWwy1QyxeNs1B436GPMTWB2nATZZAiZoK",
+          "exists": true,
+          "layoutValid": true,
+          "rawSizeUsd": "0",
+          "zeroExposure": true
+        },
+        "orders": [
+          {
+            "id": "3NsqoMshZhesNaob2Ccbs1BmvwGBp7ekoRcfZVBnigYY",
+            "exists": false
+          },
+          {
+            "id": "Bsz2QoHoZWqWqiwwrvrkYrezXxNoJUyspygK3ukbVdYS",
+            "exists": false
+          }
+        ]
+      },
+      "apiSlot": 530496757,
+      "apiTargetExposureAndOrdersZero": true
+    },
+    "receipt": "devnet-cleanup-receipt.json"
+  },
+  "limits": [
+    "This is devnet technical acceptance, not production readiness or user-demand validation.",
+    "Close and cancel are separate transactions and are not atomic.",
+    "The first close used keeper cleanup; ExitGuard signed cancellations only in the separate cleanup fixture.",
+    "No funded mainnet execution, Phantom/Solflare extension acceptance, public deployment, or hackathon submission is established."
+  ]
+}

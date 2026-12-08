@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.vercel/
+.deployment/
+work/
+screenshots/
+*.zip
+test-results/
+playwright-report/
+*.log
+local-phoenix/receipts/
+

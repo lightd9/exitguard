@@ -1,0 +1,47 @@
+{
+  "verifiedAt": "2026-12-07T20:23:08.171404+00:00",
+  "environment": "localnet",
+  "runtime": "litesvm",
+  "unitTests": {
+    "passed": 137,
+    "failed": 0
+  },
+  "defaultBrowserSuite": {
+    "passed": 46,
+    "failed": 0
+  },
+  "affectedLocalBrowserRecheck": {
+    "passed": 5,
+    "failed": 0
+  },
+  "unmockedNativeBrowser": {
+    "passed": 1,
+    "failed": 0,
+    "signedActions": 2,
+    "receiptReloadVerified": true
+  },
+  "nativeRuntime": {
+    "checks": 15,
+    "signedActions": 10,
+    "evidence": "phoenix-local-runtime.json"
+  },
+  "productionBuild": "passed",
+  "typescript": "passed",
+  "freshVmBootAndAutostart": "verified",
+  "recordingReady": {
+    "positions": 6,
+    "triggerOrders": 12,
+    "symbols": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "receiptHistoryEmpty": true
+  },
+  "gmtradeFixtureEvidenceUnchanged": true,
+  "limits": [
+    "Private Phoenix exchange with fake collateral; no public chain submission.",
+    "Solflare view selects shared isolated Phoenix accounts; not execution through Solflare app.",
+    "Public-network Phoenix integration remains Mainnet reading and venue handoff."
+  ]
+}

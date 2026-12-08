@@ -1,0 +1,17 @@
+{
+  "name": "exitguard-phoenix-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "tsx service.ts", "check": "tsc --noEmit" },
+  "dependencies": {
+    "@ellipsis-labs/rise": "0.13.0",
+    "@solana/kit": "8.4.0",
+    "@solana/web3.js": "1.98.4",
+    "@noble/hashes": "2.0.1",
+    "litesvm": "1.4.1",
+    "tsx": "4.21.0"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "^22.15.21" }
+}
