@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-08",
+  "result": "passed",
+  "scope": "Local Chromium UI with mocked API routes and synthetic Solana transactions; no public devnet transactions submitted.",
+  "command": "npx playwright test tests/ui.spec.ts --grep 'hosted devnet signer'",
+  "testsPassed": 1,
+  "checks": [
+    "A devnet owner watch link does not select a hosted signer.",
+    "Explicit hosted wallet selection is persisted for the configured devnet owner.",
+    "The hosted signer rejects switching to mainnet.",
+    "The signed close and opaque plan proof survive an interrupted relay and page reload.",
+    "Recovery retries the same close bytes and signature without signing a second close.",
+    "The full close and both linked-order cancellations complete without a browser wallet.",
+    "The final receipt records devnet and zero remaining position size and orders."
+  ],
+  "syntheticSignatures": 3,
+  "closeRelayAttempts": 2,
+  "limitations": [
+    "Public hosted devnet acceptance depends on the server signer configuration, RPC availability, and demo-wallet test funds."
+  ]
+}
