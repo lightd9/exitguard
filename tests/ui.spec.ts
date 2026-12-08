@@ -36,7 +36,7 @@ test('landing page stays readable on mobile and opens the existing workspace', a
   await expect(page.getByRole('heading', { name: 'Your perps. One workspace.' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Open ExitGuard', exact: true })).toBeVisible();
   await page.locator('.landing-product-preview').scrollIntoViewIfNeeded();
-  await expect(page.locator('.landing-product-preview img')).toHaveJSProperty('naturalWidth', 922);
+  await expect(page.locator('.landing-product-preview img')).toHaveJSProperty('naturalWidth', 1008);
   await expect(page.getByRole('button', { name: 'Try the tour', exact: true })).toBeVisible();
   for (const width of [1440, 768, 375]) {
     await page.setViewportSize({ width, height: 900 });

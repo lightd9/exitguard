@@ -6,6 +6,14 @@ Live site: https://exitguard.vercel.app
 
 The Vercel project is `exitguard` in `fens-projects-23f5f1d2`.
 
+## Verified hosted behavior
+
+The live deployment passed a real GMTrade devnet cancellation through its own prepare, hosted signing, relay and confirmation endpoints. The orphaned SOL take-profit was removed, while both active BTC/ETH positions were preserved. [Public transaction](https://explorer.solana.com/tx/WX1mMGkxtyS8N9GPJ92s2KV8AiAyrwNux2G5ysavMTrGuZqkQNoZdkM4BTNk5JwoMct749n6ZQZwqRWt6DwMmcn?cluster=devnet) · [Acceptance evidence](verification/hosted-devnet-acceptance.json).
+
+The browser check loaded two live positions and five orders without an extension wallet, restored the explicit demo signer after refresh, and recorded no page errors. A separate browser regression with mocked API responses verified an interrupted close, exact-signature recovery and both linked-order cancellations. The full unit suite passed 199 tests; 23 relevant tests passed again after the runtime dependency compatibility pin.
+
+The `rpc-websockets` UUID dependency is pinned to a CommonJS-compatible release because Vercel's function module loader could not load its newer ESM-only dependency through `require`.
+
 ## Judge demo
 
 Open the app, select **Devnet**, then **Use devnet demo wallet** in the wallet dialog. The disposable demo wallet signs supported GMTrade actions after review and simulation. Visitors do not need a browser wallet. The private key stays in a server environment variable; never fund this public demo wallet with real assets.

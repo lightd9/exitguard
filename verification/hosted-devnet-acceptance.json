@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-08T06:09:10.610Z",
+  "base": "https://exitguard.vercel.app",
+  "network": "devnet",
+  "checks": [
+    "server-only disposable devnet signer enabled",
+    "public devnet portfolio read",
+    "exact orphan cancellation prepared and simulated",
+    "hosted signing without browser wallet",
+    "HTTPS same-origin relay",
+    "confirmed transaction and order removal",
+    "active BTC and ETH positions preserved"
+  ],
+  "owner": "9cHVzbDqAAVk7XHbp4KisNYrqY3CVUrAKh1sbHPF87HK",
+  "activePositionsBefore": [
+    "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+    "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3"
+  ],
+  "cancelledOrder": "3NPbJ46dYNuey5yjCQmRz5VLyJBaFcRRXgpi7NcvsbYy",
+  "signature": "WX1mMGkxtyS8N9GPJ92s2KV8AiAyrwNux2G5ysavMTrGuZqkQNoZdkM4BTNk5JwoMct749n6ZQZwqRWt6DwMmcn",
+  "explorer": "https://explorer.solana.com/tx/WX1mMGkxtyS8N9GPJ92s2KV8AiAyrwNux2G5ysavMTrGuZqkQNoZdkM4BTNk5JwoMct749n6ZQZwqRWt6DwMmcn?cluster=devnet",
+  "activePositionsAfter": [
+    "8PZi1gseSfnG5rYustKE7gsyST8sc1NcvLmN6W2HESi3",
+    "DthUvUMoDa1mLjhgVvjrwmvivNnEepg4LtCLXDKkgdS3"
+  ],
+  "remainingOrders": 5,
+  "status": "passed",
+  "browser": {
+    "url": "https://exitguard.vercel.app/app?network=devnet",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "positions": 2,
+    "reloadPositions": 2,
+    "hostedSelectionRestored": true,
+    "pageErrors": [],
+    "screenshot": "hosted-workspace.png"
+  },
+  "validation": {
+    "unitTestsPassed": 199,
+    "dependencyRecheckPassed": 23,
+    "hostedRecoveryBrowserTestsPassed": 1,
+    "productionBuild": "passed on Vercel"
+  }
+}

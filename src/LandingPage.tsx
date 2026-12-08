@@ -11,7 +11,7 @@ declare global {
   }
 }
 
-const desktopTourId = 'cmxe44uql00c4ny226s75w8km';
+const desktopTourId = 'cmxe9s7v500mxql2194z2tf20';
 
 function openDesktopTour() {
   if (window.Supademo?.open) {
